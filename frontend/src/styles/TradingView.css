@@ -1,0 +1,28 @@
+.trading-view {
+  padding: 20px;
+}
+
+.market-overview {
+  padding: 24px;
+  height: 500px;
+  border-radius: 12px !important;
+}
+
+.trading-panel {
+  padding: 24px;
+  height: 500px;
+  border-radius: 12px !important;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.price-chart {
+  height: 400px;
+  margin-top: 20px;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

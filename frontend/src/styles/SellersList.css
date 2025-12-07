@@ -1,0 +1,77 @@
+/* Overall container */
+.sellers-list-container {
+    padding: 20px;
+    max-width: max-content;
+    margin: auto;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading styles */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 2rem; /* Increased size for better visibility */
+    color: #333; /* Darker color for contrast */
+}
+
+/* Search Bar styles */
+.search-bar {
+    width: 100%;
+    padding: 12px; /* Slightly larger padding */
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem; /* Font size for better readability */
+    transition: border-color 0.3s; /* Transition effect */
+}
+
+.search-bar:focus {
+    outline: none;
+    border-color: #007BFF; /* Change border color on focus */
+}
+
+/* Company cards container */
+.company-cards {
+    display: flex;
+    flex-wrap: wrap; /* Allow wrapping of cards */
+    gap: 15px; /* Increased gap for better spacing */
+}
+
+/* Individual company card styles */
+.company-card {
+    flex: 1; /* Allow cards to stretch and fill available space */
+    min-width: 300px; /* Minimum width to maintain card size */
+    border: 1px solid #e0e0e0; /* Light gray border */
+    border-radius: 8px;
+    padding: 20px; /* Slightly larger padding */
+    background-color: #f9f9f9;
+    transition: transform 0.2s, box-shadow 0.2s; /* Add transition for hover effect */
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+/* Hover effect for company cards */
+.company-card:hover {
+    transform: translateY(-3px); /* Lift effect on hover */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Enhanced shadow on hover */
+}
+
+/* Card headings */
+.company-card h3 {
+    margin: 0;
+    color: #007BFF; /* Color to highlight company names */
+}
+
+/* Paragraph styles inside company cards */
+.company-card p {
+    margin: 5px 0;
+    color: #555; /* Slightly lighter color for paragraph text */
+}
+
+/* No sellers found message */
+.no-sellers {
+    text-align: center;
+    font-style: italic;
+    color: #888; /* Gray color for no sellers message */
+}

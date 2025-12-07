@@ -1,0 +1,70 @@
+.profile-container {
+  padding: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.profile-paper {
+  padding: 32px;
+  margin-bottom: 24px;
+}
+
+.profile-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.profile-header .MuiAvatar-root {
+  margin: 0 auto 16px;
+}
+
+.profile-actions {
+  display: flex;
+  gap: 16px;
+  justify-content: flex-end;
+  margin-top: 24px;
+}
+
+.profile-paper .MuiGrid-item {
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.profile-paper .MuiTypography-subtitle1 {
+  margin-bottom: 8px;
+  color: #666;
+}
+
+.profile-paper .MuiDivider-root {
+  margin: 24px 0;
+}
+
+.MuiDivider-root {
+  margin: 24px 0 !important;
+}
+
+.MuiTypography-subtitle1 {
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.MuiTypography-body1 {
+  font-size: 1.1rem;
+}
+
+.loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 60vh;
+}
+
+.profile-paper .MuiButton-root {
+  margin-top: 2rem;
+}
+
+@media (max-width: 600px) {
+  .profile-paper {
+    padding: 1rem;
+  }
+}

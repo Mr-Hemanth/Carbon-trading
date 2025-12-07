@@ -1,0 +1,26 @@
+.notification-center {
+  position: relative;
+}
+
+.notification-item {
+  padding: 8px;
+  border-radius: 4px;
+  margin: 4px 0;
+  min-width: 200px;
+}
+
+.notification-item.info {
+  background-color: #e3f2fd;
+}
+
+.notification-item.success {
+  background-color: #e8f5e9;
+}
+
+.notification-item.warning {
+  background-color: #fff3e0;
+}
+
+.notification-item.error {
+  background-color: #ffebee;
+}

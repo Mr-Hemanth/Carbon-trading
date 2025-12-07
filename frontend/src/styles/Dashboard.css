@@ -1,0 +1,82 @@
+.dashboard-container {
+  padding: 24px;
+  margin-bottom: 200px;
+}
+
+.dashboard-loading,
+.dashboard-error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  gap: 16px;
+}
+
+.stats-card {
+  padding: 24px;
+  text-align: center;
+  transition: transform 0.3s ease;
+  border-radius: 12px !important;
+  background: linear-gradient(145deg, #ffffff, #f5f5f5);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+.stats-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+  font-size: 24px;
+}
+
+.transaction-list {
+  margin-top: 16px;
+}
+
+.transaction-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  border-bottom: 1px solid #eee;
+}
+
+.transaction-info {
+  flex: 1;
+}
+
+.transaction-details {
+  text-align: right;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.status-pending {
+  color: #f57c00;
+}
+
+.status-completed {
+  color: #388e3c;
+}
+
+.status-cancelled {
+  color: #d32f2f;
+}
+
+@media (max-width: 960px) {
+  .transaction-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .transaction-details {
+    width: 100%;
+    justify-content: flex-start;
+  }
+}
